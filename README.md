@@ -1,6 +1,6 @@
 # Shiraz Amadu Bello — Portfolio
 
-Personal portfolio built with **React 19 + TypeScript + Vite**, deployed to **GitHub Pages** from the `gh-pages` branch.
+Personal portfolio built with **React 19 + TypeScript + Vite**, deployed to **GitHub Pages** from the `master` branch (built files only).
 
 ## Develop
 
@@ -24,14 +24,17 @@ All text lives in [`src/content.ts`](src/content.ts) and is type-checked against
 
 ## Deploy to GitHub Pages
 
-The source code lives on `master`; the built site (`dist/`) is published to the `gh-pages` branch.
+| Branch   | Contains                                   |
+| -------- | ------------------------------------------ |
+| `source` | This source code — work and commit here    |
+| `master` | The built site only — served by GitHub Pages |
 
 ```bash
-npm run deploy     # type-check, build, then push dist/ to the gh-pages branch
+npm run deploy     # type-check, build, then publish dist/ to the master branch
 ```
 
-One-time setup on GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch →
-Branch: `gh-pages` / `(root)`**. The site updates at https://shirazbello.github.io/ about a minute after each deploy.
+GitHub Pages serves `master` / `(root)`. The site updates at https://shirazbello.github.io/ about a minute after
+each deploy. Never commit to `master` by hand — `npm run deploy` replaces its contents with the latest build.
 
 `CV/`, `Profile.pdf`, `PROFESSIONAL PICTURES/`, `_old-template/`, `node_modules/` and `dist/` are git-ignored
 and never pushed. `public/service-worker.js` removes the old site's cached service worker for returning visitors.

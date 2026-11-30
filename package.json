@@ -10,7 +10,7 @@
     "preview": "vite preview",
     "shot": "node scripts/screenshot.mjs",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist --dotfiles --branch gh-pages --message \"Deploy portfolio\""
+    "deploy": "gh-pages -d dist --dotfiles --branch master --message \"Deploy portfolio\""
   },
   "dependencies": {
     "react": "^19.3.1",
